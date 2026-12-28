@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Unser Familienkochbuch",
+  "short_name": "Kochbuch",
+  "lang": "de",
+  "start_url": "./?app=1#woche",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5ef",
+  "theme_color": "#234c3b",
+  "icons": [
+    {
+      "src": "app-icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "app-icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
