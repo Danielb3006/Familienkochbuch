@@ -3,7 +3,7 @@
   "name": "Unser Familienkochbuch",
   "short_name": "Kochbuch",
   "lang": "de",
-  "start_url": "./?app=1#woche",
+  "start_url": "./?app=1#start",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f6f5ef",
